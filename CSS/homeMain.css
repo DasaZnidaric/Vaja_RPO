@@ -40,3 +40,7 @@ main .carousel-image {
         background-position: center;
     }
 }
+
+.banner-link { display: block; width: 100%; height: 100%; }
+main .carousel-image { height: clamp(280px, 42vw, 600px); }
+@media (max-width: 991.98px) { main .carousel-image { height: clamp(300px, 75vw, 600px); background-size: contain; } }

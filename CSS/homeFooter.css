@@ -24,3 +24,5 @@ footer .nav-link:hover{
 footer {
     font-family:"Font", sans-serif;
   }
+
+@media (max-width: 767px) { footer .nav { width: 100%; justify-content: center !important; } footer p { width: 100%; text-align: center; margin-bottom: 12px !important; } }

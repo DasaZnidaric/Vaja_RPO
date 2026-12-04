@@ -1,0 +1,21 @@
+/* Kartice izdelkov – videz originalne trgovine KRDELO */
+.catalog-section { padding-top: 40px; padding-bottom: 48px; text-align: center; }
+.catalog-section h1 { font-size: clamp(1.5rem, 3vw, 2.2rem); margin-bottom: 28px; color: white; }
+.product-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; align-items: start; }
+.product-card { width: 100%; max-width: 350px; margin: 0 auto; border: 1px solid white; box-shadow: 0 0 10px white; background: rgb(36, 36, 36); color: white; text-align: left; min-width: 0; }
+.product-card .product-image { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: white; }
+.product-details { padding: 5px; }
+.product-top, .product-bottom { display: flex; align-items: center; justify-content: space-between; gap: 5px; }
+.product-top { font-size: 16px; }
+.product-card h2 { font-size: 25px; font-weight: 400; line-height: 1.3; margin: 5px 0 2px; overflow-wrap: anywhere; }
+.product-stock { font-size: 12px; }
+.in-stock { color: #04ff00; }
+.out-of-stock { color: red; }
+.product-price { font-size: 23px; font-weight: 400; margin: 2px 0 0; }
+.product-bottom del { font-size: 15px; }
+.product-heart, .product-cart { color: white; border: none; font: inherit; opacity: 1; }
+.product-heart { background: none; padding: 0 5px; }
+.product-cart { background: rgb(248, 69, 69); padding: 1px 6px; font-size: 16px; white-space: nowrap; }
+@media (max-width: 1199px) { .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 767px) { .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; } .product-card h2 { font-size: 19px; } .product-cart { font-size: 13px; } .product-bottom { flex-wrap: wrap; } }
+@media (max-width: 359px) { .product-grid { grid-template-columns: 1fr; } }

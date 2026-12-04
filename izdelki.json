@@ -1,0 +1,361 @@
+[
+    {
+        "izdelekID": 1,
+        "kategorijaID": 1,
+        "slika": "izdelkiSlike/1_1.png",
+        "naslov": "Moon Wolf Shirt",
+        "opis" : "Dolga majica z nekoliko bolj elegantnim videzom od običajne majice s kratkimi rokavi ponuja vrhunsko udobje. Rokavi dodajo prijeten okvir. Majica nima stranskih šivov. Ramenski del je ojačan za boljšo trpežnost, kar omogoča udobno prileganje okoli ramen in vratu. Izdelana je iz 100% bombaža, pri čemer se sestava vlaken lahko razlikuje glede na barvo. Tkanina je srednje debela (203 g/m²), ima klasičen kroj in všito etiketo. Velikost je manjša od običajne",
+        "zaloga": true,
+        "cena": "29,99€",
+        "znizanoIz": "39,99€",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 2,
+        "kategorijaID": 1,
+        "slika": "izdelkiSlike/2_1.png",
+        "naslov": "Wolf Karma Shirt",
+        "opis" : "Dolga majica z nekoliko bolj elegantnim videzom od običajne majice s kratkimi rokavi ponuja vrhunsko udobje. Rokavi dodajo prijeten okvir. Majica nima stranskih šivov. Ramenski del je ojačan za boljšo trpežnost, kar omogoča udobno prileganje okoli ramen in vratu. Izdelana je iz 100% bombaža, pri čemer se sestava vlaken lahko razlikuje glede na barvo. Tkanina je srednje debela (203 g/m²), ima klasičen kroj in všito etiketo. Velikost je manjša od običajne",
+        "zaloga": true,
+        "cena": "34,99€",
+        "znizanoIz": "",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 3,
+        "kategorijaID": 1,
+        "slika": "izdelkiSlike/3_1.png",
+        "naslov": "Fearless Wolf Shirt",
+        "opis" : "Dolga majica z nekoliko bolj elegantnim videzom od običajne majice s kratkimi rokavi ponuja vrhunsko udobje. Rokavi dodajo prijeten okvir. Majica nima stranskih šivov. Ramenski del je ojačan za boljšo trpežnost, kar omogoča udobno prileganje okoli ramen in vratu. Izdelana je iz 100% bombaža, pri čemer se sestava vlaken lahko razlikuje glede na barvo. Tkanina je srednje debela (203 g/m²), ima klasičen kroj in všito etiketo. Velikost je manjša od običajne",
+        "zaloga": true,
+        "cena": "29,99€",
+        "znizanoIz": "34,99€",
+        "featured": true
+    },
+
+    {
+        "izdelekID": 4,
+        "kategorijaID": 1,
+        "slika": "izdelkiSlike/4_1.png",
+        "naslov": "Wolf Shirt",
+        "opis" : "Dolga majica z nekoliko bolj elegantnim videzom od običajne majice s kratkimi rokavi ponuja vrhunsko udobje. Rokavi dodajo prijeten okvir. Majica nima stranskih šivov. Ramenski del je ojačan za boljšo trpežnost, kar omogoča udobno prileganje okoli ramen in vratu. Izdelana je iz 100% bombaža, pri čemer se sestava vlaken lahko razlikuje glede na barvo. Tkanina je srednje debela (203 g/m²), ima klasičen kroj in všito etiketo. Velikost je manjša od običajne",
+        "zaloga": false,
+        "cena": "29,99€",
+        "znizanoIz": "39,99€",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 5,
+        "kategorijaID": 1,
+        "slika": "izdelkiSlike/5_1.png",
+        "naslov": "Wolf Quote Shirt",
+        "opis" : "Dolga majica z nekoliko bolj elegantnim videzom od običajne majice s kratkimi rokavi ponuja vrhunsko udobje. Rokavi dodajo prijeten okvir. Majica nima stranskih šivov. Ramenski del je ojačan za boljšo trpežnost, kar omogoča udobno prileganje okoli ramen in vratu. Izdelana je iz 100% bombaža, pri čemer se sestava vlaken lahko razlikuje glede na barvo. Tkanina je srednje debela (203 g/m²), ima klasičen kroj in všito etiketo. Velikost je manjša od običajne",
+        "zaloga": true,
+        "cena": "34,99€",
+        "znizanoIz": "",
+        "featured": true
+    },
+
+    {
+        "izdelekID": 6,
+        "kategorijaID": 2,
+        "slika": "izdelkiSlike/6_2.png",
+        "naslov": "Moon Wolf T-Shirt",
+        "opis" : "Izboljšajte svoj videz z moško premium majico. Ta majica ima urejen, eleganten kroj ter je trpežna in mehka zaradi svojega materiala iz prepletenega bombaža. Z 6,5 oz/yd² (220 g/m²) materiala, rednim krojem in stranskim šivom, lahko to majico nosite v plasteh ali samostojno in uživajte v odličnem videzu z malo truda! ",
+        "zaloga": true,
+        "cena": "19,99€",
+        "znizanoIz": "29,99€",
+        "featured": true
+    },
+
+    {
+        "izdelekID": 7,
+        "kategorijaID": 2,
+        "slika": "izdelkiSlike/7_2.png",
+        "naslov": "Wolf Karma T-Shirt",
+        "opis" : "Izboljšajte svoj videz z moško premium majico. Ta majica ima urejen, eleganten kroj ter je trpežna in mehka zaradi svojega materiala iz prepletenega bombaža. Z 6,5 oz/yd² (220 g/m²) materiala, rednim krojem in stranskim šivom, lahko to majico nosite v plasteh ali samostojno in uživajte v odličnem videzu z malo truda! ",
+        "zaloga": false,
+        "cena": "29,99€",
+        "znizanoIz": "",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 8,
+        "kategorijaID": 2,
+        "slika": "izdelkiSlike/8_2.png",
+        "naslov": "Space Wolf T-Shirt",
+        "opis" : "Izboljšajte svoj videz z moško premium majico. Ta majica ima urejen, eleganten kroj ter je trpežna in mehka zaradi svojega materiala iz prepletenega bombaža. Z 6,5 oz/yd² (220 g/m²) materiala, rednim krojem in stranskim šivom, lahko to majico nosite v plasteh ali samostojno in uživajte v odličnem videzu z malo truda! ",
+        "zaloga": true,
+        "cena": "24,99€",
+        "znizanoIz": "34,99€",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 9,
+        "kategorijaID": 2,
+        "slika": "izdelkiSlike/9_2.png",
+        "naslov": "Red Moon T-Shirt",
+        "opis" : "Izboljšajte svoj videz z moško premium majico. Ta majica ima urejen, eleganten kroj ter je trpežna in mehka zaradi svojega materiala iz prepletenega bombaža. Z 6,5 oz/yd² (220 g/m²) materiala, rednim krojem in stranskim šivom, lahko to majico nosite v plasteh ali samostojno in uživajte v odličnem videzu z malo truda! ",
+        "zaloga": true,
+        "cena": "14,99€",
+        "znizanoIz": "24,99€",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 10,
+        "kategorijaID": 2,
+        "slika": "izdelkiSlike/10_2.png",
+        "naslov": "Skull Crusher T-Shirt",
+        "opis" : "Izboljšajte svoj videz z moško premium majico. Ta majica ima urejen, eleganten kroj ter je trpežna in mehka zaradi svojega materiala iz prepletenega bombaža. Z 6,5 oz/yd² (220 g/m²) materiala, rednim krojem in stranskim šivom, lahko to majico nosite v plasteh ali samostojno in uživajte v odličnem videzu z malo truda! ",
+        "zaloga": true,
+        "cena": "19,99€",
+        "znizanoIz": "29,99€",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 11,
+        "kategorijaID": 3,
+        "slika": "izdelkiSlike/11_3.png",
+        "naslov": "No Pain No Gain Hoodie",
+        "opis" : "Vsak potrebuje udobno kapuco, v katero se lahko zavije, zato izberite eno, ki je mehka, gladka in stilsko dovršena. To je popolna izbira za hladnejše večere! Kapuca je podvojena z ujemajočo vrvico. Četrtinsko obrnjeno telo preprečuje gube po sredini. Športni rebrasti manšeti in pas z elastanom so izdelani v razmerju 1 × 1. Sprednji žep na vrečko ter dvojno šivani ovratnik, ramena, rokavne odprtine, manšete in rob zagotavljajo vzdržljivost in kakovost.",
+        "zaloga": true,
+        "cena": "34,99€",
+        "znizanoIz": "44,99€",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 12,
+        "kategorijaID": 3,
+        "slika": "izdelkiSlike/12_3.png",
+        "naslov": "Fearless Hoodie",
+        "opis" : "Vsak potrebuje udobno kapuco, v katero se lahko zavije, zato izberite eno, ki je mehka, gladka in stilsko dovršena. To je popolna izbira za hladnejše večere! Kapuca je podvojena z ujemajočo vrvico. Četrtinsko obrnjeno telo preprečuje gube po sredini. Športni rebrasti manšeti in pas z elastanom so izdelani v razmerju 1 × 1. Sprednji žep na vrečko ter dvojno šivani ovratnik, ramena, rokavne odprtine, manšete in rob zagotavljajo vzdržljivost in kakovost.",
+        "zaloga": true,
+        "cena": "39,99€",
+        "znizanoIz": "",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 13,
+        "kategorijaID": 3,
+        "slika": "izdelkiSlike/13_3.png",
+        "naslov": "No More Excuses Hoodie",
+        "opis" : "Vsak potrebuje udobno kapuco, v katero se lahko zavije, zato izberite eno, ki je mehka, gladka in stilsko dovršena. To je popolna izbira za hladnejše večere! Kapuca je podvojena z ujemajočo vrvico. Četrtinsko obrnjeno telo preprečuje gube po sredini. Športni rebrasti manšeti in pas z elastanom so izdelani v razmerju 1 × 1. Sprednji žep na vrečko ter dvojno šivani ovratnik, ramena, rokavne odprtine, manšete in rob zagotavljajo vzdržljivost in kakovost.",
+        "zaloga": false,
+        "cena": "44,99€",
+        "znizanoIz": "",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 14,
+        "kategorijaID": 3,
+        "slika": "izdelkiSlike/14_3.png",
+        "naslov": "Walk The Talk Jacket",
+        "opis" : "Vsak potrebuje udobno kapuco, v katero se lahko zavije, zato izberite eno, ki je mehka, gladka in stilsko dovršena. To je popolna izbira za hladnejše večere! Kapuca je podvojena z ujemajočo vrvico. Četrtinsko obrnjeno telo preprečuje gube po sredini. Športni rebrasti manšeti in pas z elastanom so izdelani v razmerju 1 × 1. Sprednji žep na vrečko ter dvojno šivani ovratnik, ramena, rokavne odprtine, manšete in rob zagotavljajo vzdržljivost in kakovost.",
+        "zaloga": true,
+        "cena": "29,99€",
+        "znizanoIz": "39,99€",
+        "featured": true
+    },
+
+    {
+        "izdelekID": 15,
+        "kategorijaID": 3,
+        "slika": "izdelkiSlike/15_3.png",
+        "naslov": "Black Hoodie",
+        "opis" : "Vsak potrebuje udobno kapuco, v katero se lahko zavije, zato izberite eno, ki je mehka, gladka in stilsko dovršena. To je popolna izbira za hladnejše večere! Kapuca je podvojena z ujemajočo vrvico. Četrtinsko obrnjeno telo preprečuje gube po sredini. Športni rebrasti manšeti in pas z elastanom so izdelani v razmerju 1 × 1. Sprednji žep na vrečko ter dvojno šivani ovratnik, ramena, rokavne odprtine, manšete in rob zagotavljajo vzdržljivost in kakovost.",
+        "zaloga": true,
+        "cena": "39,99€",
+        "znizanoIz": "49,99€",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 16,
+        "kategorijaID": 4,
+        "slika": "izdelkiSlike/16_4.png",
+        "naslov": "Space Sweatpants",
+        "opis" : "Trenirke za vse letne čase, primerne tako za moške kot ženske, ponujajo brezskrbno zvezdniško videz prostega časa. Postopek barvanja oblačil zagotavlja edinstveno barvo vsakega para, z dvema žepoma spredaj in enim zadaj ter prilagodljivo vrvico za varno prileganje v pasu. Idealne za sproščene in ohlapne vsakodnevne stile.",
+        "zaloga": false,
+        "cena": "44,99€",
+        "znizanoIz": "49,99€",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 17,
+        "kategorijaID": 4,
+        "slika": "izdelkiSlike/17_4.png",
+        "naslov": "Fearless Sweatpants",
+        "opis" : "Trenirke za vse letne čase, primerne tako za moške kot ženske, ponujajo brezskrbno zvezdniško videz prostega časa. Postopek barvanja oblačil zagotavlja edinstveno barvo vsakega para, z dvema žepoma spredaj in enim zadaj ter prilagodljivo vrvico za varno prileganje v pasu. Idealne za sproščene in ohlapne vsakodnevne stile.",
+        "zaloga": true,
+        "cena": "39,99€",
+        "znizanoIz": "49,99€",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 18,
+        "kategorijaID": 4,
+        "slika": "izdelkiSlike/18_4.png",
+        "naslov": "Gray Sweatpants",
+        "opis" : "Trenirke za vse letne čase, primerne tako za moške kot ženske, ponujajo brezskrbno zvezdniško videz prostega časa. Postopek barvanja oblačil zagotavlja edinstveno barvo vsakega para, z dvema žepoma spredaj in enim zadaj ter prilagodljivo vrvico za varno prileganje v pasu. Idealne za sproščene in ohlapne vsakodnevne stile.",
+        "zaloga": true,
+        "cena": "34,99€",
+        "znizanoIz": "44,99€",
+        "featured": true
+    },
+
+    {
+        "izdelekID": 19,
+        "kategorijaID": 4,
+        "slika": "izdelkiSlike/19_4.png",
+        "naslov": "Wolf Quote Sweatpants",
+        "opis" : "Trenirke za vse letne čase, primerne tako za moške kot ženske, ponujajo brezskrbno zvezdniško videz prostega časa. Postopek barvanja oblačil zagotavlja edinstveno barvo vsakega para, z dvema žepoma spredaj in enim zadaj ter prilagodljivo vrvico za varno prileganje v pasu. Idealne za sproščene in ohlapne vsakodnevne stile.",
+        "zaloga": true,
+        "cena": "44,99€",
+        "znizanoIz": "",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 20,
+        "kategorijaID": 4,
+        "slika": "izdelkiSlike/20_4.png",
+        "naslov": "Skull Crusher Sweatpants",
+        "opis" : "Trenirke za vse letne čase, primerne tako za moške kot ženske, ponujajo brezskrbno zvezdniško videz prostega časa. Postopek barvanja oblačil zagotavlja edinstveno barvo vsakega para, z dvema žepoma spredaj in enim zadaj ter prilagodljivo vrvico za varno prileganje v pasu. Idealne za sproščene in ohlapne vsakodnevne stile.",
+        "zaloga": false,
+        "cena": "49,99€",
+        "znizanoIz": "",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 21,
+        "kategorijaID": 5,
+        "slika": "izdelkiSlike/21_5.png",
+        "naslov": "Fearless Wolf Shorts",
+        "opis" : "Odkrijte udobje in stil naših klasičnih moških lanenih kratkih hlač, ki se odlično prilegajo za vroče poletne dni. Z rednim prileganjem in možnostjo prilagajanja velikosti, nas lahko vedno kontaktirate z vprašanji o velikosti. Te hlače so izdelane iz 100% evropskega lana, ki zagotavlja vrhunsko kakovost in trpežnost. Ne zamudite priložnosti za brezčasen kos oblačila, ki bo vaš zvesti spremljevalec v vročih poletnih mesecih.",
+        "zaloga": true,
+        "cena": "24,99€",
+        "znizanoIz": "34,99€",
+        "featured": true
+    },
+
+    {
+        "izdelekID": 22,
+        "kategorijaID": 5,
+        "slika": "izdelkiSlike/22_5.png",
+        "naslov": "Lion Shorts",
+        "opis" : "Odkrijte udobje in stil naših klasičnih moških lanenih kratkih hlač, ki se odlično prilegajo za vroče poletne dni. Z rednim prileganjem in možnostjo prilagajanja velikosti, nas lahko vedno kontaktirate z vprašanji o velikosti. Te hlače so izdelane iz 100% evropskega lana, ki zagotavlja vrhunsko kakovost in trpežnost. Ne zamudite priložnosti za brezčasen kos oblačila, ki bo vaš zvesti spremljevalec v vročih poletnih mesecih.",
+        "zaloga": true,
+        "cena": "29,99€",
+        "znizanoIz": "",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 23,
+        "kategorijaID": 5,
+        "slika": "izdelkiSlike/23_5.png",
+        "naslov": "Space Shorts",
+        "opis" : "Odkrijte udobje in stil naših klasičnih moških lanenih kratkih hlač, ki se odlično prilegajo za vroče poletne dni. Z rednim prileganjem in možnostjo prilagajanja velikosti, nas lahko vedno kontaktirate z vprašanji o velikosti. Te hlače so izdelane iz 100% evropskega lana, ki zagotavlja vrhunsko kakovost in trpežnost. Ne zamudite priložnosti za brezčasen kos oblačila, ki bo vaš zvesti spremljevalec v vročih poletnih mesecih.",
+        "zaloga": true,
+        "cena": "34,99€",
+        "znizanoIz": "",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 24,
+        "kategorijaID": 5,
+        "slika": "izdelkiSlike/24_5.png",
+        "naslov": "Wolf Quote Shorts",
+        "opis" : "Odkrijte udobje in stil naših klasičnih moških lanenih kratkih hlač, ki se odlično prilegajo za vroče poletne dni. Z rednim prileganjem in možnostjo prilagajanja velikosti, nas lahko vedno kontaktirate z vprašanji o velikosti. Te hlače so izdelane iz 100% evropskega lana, ki zagotavlja vrhunsko kakovost in trpežnost. Ne zamudite priložnosti za brezčasen kos oblačila, ki bo vaš zvesti spremljevalec v vročih poletnih mesecih.",
+        "zaloga": true,
+        "cena": "29,99€",
+        "znizanoIz": "39,99€",
+        "featured": true
+    },
+
+    {
+        "izdelekID": 25,
+        "kategorijaID": 5,
+        "slika": "izdelkiSlike/25_5.png",
+        "naslov": "No Pain No Gain Shorts",
+        "opis" : "Odkrijte udobje in stil naših klasičnih moških lanenih kratkih hlač, ki se odlično prilegajo za vroče poletne dni. Z rednim prileganjem in možnostjo prilagajanja velikosti, nas lahko vedno kontaktirate z vprašanji o velikosti. Te hlače so izdelane iz 100% evropskega lana, ki zagotavlja vrhunsko kakovost in trpežnost. Ne zamudite priložnosti za brezčasen kos oblačila, ki bo vaš zvesti spremljevalec v vročih poletnih mesecih.",
+        "zaloga": false,
+        "cena": "24,99€",
+        "znizanoIz": "34,99€",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 26,
+        "kategorijaID": 6,
+        "slika": "izdelkiSlike/26_6.png",
+        "naslov": "Gym Wolf Shoes",
+        "opis" : "Te personalizirani copati so nepogrešljiv del domače garderobe, ki postane še bolj modno obarvan z vašim osebnim pridihom. Vsak copat je izdelan iz 100% mehkega in udobnega flanelnega flisa, zunanji podplat pa je prožen, protizdrsni in zagotavlja večjo vzdržljivost ter boljši oprijem na sijočih tleh.",
+        "zaloga": true,
+        "cena": "69,99€",
+        "znizanoIz": "",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 27,
+        "kategorijaID": 6,
+        "slika": "izdelkiSlike/27_6.png",
+        "naslov": "Street Shoes",
+        "opis" : "Ne glede na vašo edinstveno idejo za oblikovanje, jo lahko zdaj dodate na te nizke superge za moške. Izdelane iz zračne poliestrske platnene tkanine in opremljene z visoko-poli deodorantnimi vložki iz spominske pene, te personalizirane superge nosijo vse značilnosti odličnega čevlja. Dodajte svoje oblikovanje in oživite unikaten osnovni kos.",
+        "zaloga": true,
+        "cena": "54,99€",
+        "znizanoIz": "69,99€",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 28,
+        "kategorijaID": 6,
+        "slika": "izdelkiSlike/28_6.png",
+        "naslov": "Sports Shoes",
+        "opis" : "Odpeljite se na stezo z našimi novimi supergami za moške. Športni copati so na voljo z črnimi ali belimi detajli, poleg tega pa imajo izjemno udoben podplat iz spominske pene, ki se sčasoma prilagodi edinstvenim oblikam vaših stopal za povečano udobje. Podplat, narejen iz materialov TPU in EVA, skupaj z mrežasto konstrukcijo zagotavlja visoko zračnost, kar je odlično za športne aktivnosti.",
+        "zaloga": true,
+        "cena": "64,99€",
+        "znizanoIz": "",
+        "featured": true
+    },
+
+    {
+        "izdelekID": 29,
+        "kategorijaID": 6,
+        "slika": "izdelkiSlike/29_6.png",
+        "naslov": "Outdoors Shoes",
+        "opis" : "Izdelane iz zračne poliestrske platnene tkanine in opremljene z visoko-poli deodorantnimi vložki iz spominske pene, te visoke superge za moške nosijo vse značilnosti odličnega čevlja. Izberite med črnim ali belim podplatom in vezalkami ter uživajte v srebrnih kovinskih luknjicah skupaj z vezalnim zapiranjem. Dodajte svoje oblikovanje in oživite unikaten osnovni kos.",
+        "zaloga": false,
+        "cena": "59,99€",
+        "znizanoIz": "74,99€",
+        "featured": false
+    },
+
+    {
+        "izdelekID": 30,
+        "kategorijaID": 6,
+        "slika": "izdelkiSlike/30_6.png",
+        "naslov": "Space Shoes",
+        "opis" : "Naj vaša stopala dihajo! S kakovostnim potiskom so te japonke nepogrešljiv kos na plaži, okoli hiše ali za popestritev posebne oprave v vročih poletnih dneh.",
+        "zaloga": true,
+        "cena": "19,99€",
+        "znizanoIz": "",
+        "featured": false
+    }
+    ]

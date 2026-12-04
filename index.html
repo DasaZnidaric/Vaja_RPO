@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-    <html lang="en" data-bs-theme="dark">
+    <html lang="sl" data-bs-theme="dark">
 
     <head>
         <meta charset="UTF-8">
@@ -14,7 +14,8 @@
         <link rel="stylesheet" href="CSS/homeHeader.css">
         <link rel="stylesheet" href="CSS/homeMain.css">
         <link rel="stylesheet" href="CSS/homeFooter.css">
-        <title>Wolf Store</title>
+        <link rel="stylesheet" href="CSS/products.css">
+        <title>KRDELO</title>
 
     </head>
 
@@ -28,9 +29,9 @@
 
                 <div class="container-fluid">
                     
-                  <a class="navbar-brand mx-2"> <img src = "Slike/Logo.png" width="75" height="65"> <!-- LOGO --> </a>
+                  <a class="navbar-brand mx-2" href="index.html"><img src="Slike/Logo.png" alt="KRDELO – domača stran" class="brand-logo"></a>
                   
-                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Odpri ali zapri meni">
                     <span class="meni" style="position: relative; top: 2px;">MENI</span>
                     <span class="navbar-toggler-icon"></span>
                   </button>
@@ -42,27 +43,28 @@
                         <a class="nav-link active" aria-current="page" href="index.html">Domov</a>
                       </li>
                       <li class="nav-item">
-                        <a class="nav-link" href="O trgovini.html">O trgovini</a>
+                        <a class="nav-link" href="#" aria-disabled="true" title="Predvideno v naslednjih ciklih" aria-disabled="true" title="Predvideno v naslednjih ciklih">O trgovini</a>
                       </li>
                       <li class="nav-item">
                         <a class="nav-link" href="izdelki.html">Izdelki</a>
                       </li>
                       <li class="nav-item">
-                        <a class="nav-link" href="blogi.html">Blogi</a>
+                        <a class="nav-link" href="#" aria-disabled="true" title="Predvideno v naslednjih ciklih" aria-disabled="true" title="Predvideno v naslednjih ciklih">Blogi</a>
                       </li>
                       <li class="nav-item">
-                        <a class="nav-link" href="kontakt.php">Kontakt</a>
+                        <a class="nav-link" href="#" aria-disabled="true" title="Predvideno v naslednjih ciklih" aria-disabled="true" title="Predvideno v naslednjih ciklih">Kontakt</a>
                       </li>
                       <li class="nav-item">
-                        <a class="nav-link" href="kosarica.html"><i class="fa-solid fa-cart-shopping"></i></a>
+                        <a class="nav-link" href="#" aria-disabled="true" title="Predvideno v naslednjih ciklih" aria-disabled="true" title="Predvideno v naslednjih ciklih"><i class="fa-solid fa-cart-shopping"></i></a>
                       </li>
                       <li class="nav-item">
-                        <a class="nav-link" href="#"><i class="fa-regular fa-heart"></i></a>
+                        <a class="nav-link" href="#" aria-disabled="true" title="Predvideno v naslednjih ciklih"><i class="fa-regular fa-heart"></i></a>
                       </li>
 
+                  </ul>
                   <form class="d-flex" role="search" onsubmit="return false">
-                    <input class="form-control me-3" type="search" placeholder="Iskanje" aria-label="Search">
-                        <button class="btn btn-outline-secondary me-3" type="submit">
+                    <input class="form-control me-3" disabled type="search" placeholder="Iskanje" aria-label="Search">
+                        <button class="btn btn-outline-secondary me-3" type="submit" disabled>
                             <i class="fa-solid fa-magnifying-glass" style="color: #f0f0f0;"></i>
                         </button>
                   </form>
@@ -70,10 +72,7 @@
                   </div>
                 </div>
 
-                <div class="d-none d-lg-block">
-                  <a class="navbar-brand mx-2">
-                      <img src = "Slike/Logo.png" width="75" height="65"> <!-- LOGO --></a>
-                </div>
+                
 
               </nav>
 
@@ -81,29 +80,17 @@
 
         <main>
 
-          <container class="carousel">
+          <section class="carousel" aria-label="Promocijske pasice">
 
             <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
 
               <div class="carousel-inner">
                 
-                <a href="izdelki.html">
-                  <div class="carousel-item carousel-image bg-img-1 active" data-bs-interval="5000">
-                    <!-- <img src="Slike/carouselTemplate.png" class="d-block w-100" alt="..."> -->
-                  </div>
-                  </a>
+                <div class="carousel-item carousel-image bg-img-1 active" data-bs-interval="5000"><a class="banner-link" href="izdelki.html" aria-label="Oglej si izdelke"></a></div>
   
-                  <a href="izdelki.html">
-                  <div class="carousel-item carousel-image bg-img-2" data-bs-interval="5000">
-                    <!-- <img src="Slike/carouselTemplate.png" class="d-block w-100" alt="..."> -->
-                  </div>
-                  </a>
+                  <div class="carousel-item carousel-image bg-img-2" data-bs-interval="5000"><a class="banner-link" href="izdelki.html" aria-label="Oglej si izdelke"></a></div>
   
-                  <a href="izdelki.html">
-                  <div class="carousel-item carousel-image bg-img-3" data-bs-interval="5000">
-                    <!-- <img src="Slike/carouselTemplate.png" class="d-block w-100" alt="..."> -->
-                  </div>
-                  </a>
+                  <div class="carousel-item carousel-image bg-img-3" data-bs-interval="5000"><a class="banner-link" href="izdelki.html" aria-label="Oglej si izdelke"></a></div>
                   
               </div>
 
@@ -119,8 +106,13 @@
 
             </div>
             <br>
-          </container>
+          </section>
 
+      <section class="container catalog-section" aria-labelledby="featured-title">
+            <h1 id="featured-title">PRILJUBLJENI IZDELKI</h1>
+            <div id="featured-products" class="product-grid" aria-live="polite"></div>
+            <a class="btn btn-outline-light mt-4" href="izdelki.html">Vsi izdelki</a>
+          </section>
       </main>
 
         <footer>
@@ -131,12 +123,12 @@
           
               <ul class="nav col-md-4 justify-content-end">
                 <li class="nav-item"><a href="index.html" class="nav-link px-2">Domov</a></li>
-                <li class="nav-item"><a href="O trgovini.html" class="nav-link px-1">O trgovini</a></li>
+                <li class="nav-item"><a href="#" aria-disabled="true" title="Predvideno v naslednjih ciklih" aria-disabled="true" title="Predvideno v naslednjih ciklih" class="nav-link px-1">O trgovini</a></li>
                 <li class="nav-item"><a href="izdelki.html" class="nav-link px-2">Izdelki</a></li>
-                <li class="nav-item"><a href="blogi.html" class="nav-link px-1">Blog</a></li>
-                <li class="nav-item"><a href="kontakt.php" class="nav-link px-2">Kontakt</a></li>
-                <li class="nav-item"><a href="kosarica.html" class="nav-link px-1"><i class="fa-solid fa-cart-shopping"></i></a></li>
-                <li class="nav-item"><a href="#" class="nav-link px-2"><i class="fa-regular fa-heart"></i></a></li>
+                <li class="nav-item"><a href="#" aria-disabled="true" title="Predvideno v naslednjih ciklih" aria-disabled="true" title="Predvideno v naslednjih ciklih" class="nav-link px-1">Blog</a></li>
+                <li class="nav-item"><a href="#" aria-disabled="true" title="Predvideno v naslednjih ciklih" aria-disabled="true" title="Predvideno v naslednjih ciklih" class="nav-link px-2">Kontakt</a></li>
+                <li class="nav-item"><a href="#" aria-disabled="true" title="Predvideno v naslednjih ciklih" aria-disabled="true" title="Predvideno v naslednjih ciklih" class="nav-link px-1"><i class="fa-solid fa-cart-shopping"></i></a></li>
+                <li class="nav-item"><a href="#" aria-disabled="true" title="Predvideno v naslednjih ciklih" class="nav-link px-2"><i class="fa-regular fa-heart"></i></a></li>
               </ul>
             </footer>
           </div>
@@ -145,6 +137,7 @@
         </footer>
 
         <script src="JS/home.js"></script>
+        <script src="JS/products.js"></script>
         
     </body>
 
