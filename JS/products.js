@@ -20,13 +20,13 @@ async function loadProducts() {
             const card = document.createElement('article');
             card.className = 'product-card';
             card.innerHTML = `
-                <img class="product-image" loading="lazy" src="${product.slika}" alt="${product.naslov}">
+                <a href="izdelek.html?id=${product.izdelekID}"><img class="product-image" loading="lazy" src="${product.slika}" alt="${product.naslov}"></a>
                 <div class="product-details">
                     <div class="product-top">
                         <span>${categories[product.kategorijaID] || ''}</span>
                         <button class="product-heart" type="button" disabled aria-label="Priljubljeni – v pripravi"><i class="fa-regular fa-heart"></i></button>
                     </div>
-                    <h2>${product.naslov}</h2>
+                    <h2><a href="izdelek.html?id=${product.izdelekID}">${product.naslov}</a></h2>
                     <div class="product-stock"><i class="fa-solid fa-circle ${product.zaloga ? 'in-stock' : 'out-of-stock'}"></i> ${product.zaloga ? 'Na zalogi' : 'Ni na zalogi'}</div>
                     <p class="product-price">${product.cena}</p>
                     <div class="product-bottom">
