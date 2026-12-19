@@ -1,0 +1,5 @@
+# Projekt je namenjen lokalnemu razvoju v XAMPP.
+Require local
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(\.git|SQL)(/|$) - [F,NC]

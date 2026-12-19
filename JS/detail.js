@@ -1,13 +1,12 @@
 async function showDetail() {
     const target = document.querySelector('#product-detail');
     try {
-        const response = await fetch('izdelki.json');
+        const response = await fetch('PHP/izdelki.php');
         if (!response.ok) throw new Error('Napaka pri nalaganju');
         const products = await response.json();
         const id = new URLSearchParams(location.search).get('id');
         const product = products.find(p => String(p.izdelekID) === id);
         if (!product) { target.textContent = 'Izdelek ne obstaja.'; return; }
-        const categories = {1:'Long sleeve shirt',2:'T-shirt',3:'Hoodie',4:'Sweatpants',5:'Shorts',6:'Shoes'};
         target.innerHTML = 
         `<article class="detail-layout">
             <img class="detail-image" alt="">
@@ -24,10 +23,10 @@ async function showDetail() {
         </article>`;
         const set = (selector, value) => target.querySelector(selector).textContent = value;
         const img = target.querySelector('img'); img.src = product.slika; img.alt = product.naslov;
-        set('.detail-category', categories[product.kategorijaID] || ''); set('h1', product.naslov);
-        set('.detail-stock', product.zaloga ? '● Na zalogi' : '● Ni na zalogi');
-        target.querySelector('.detail-stock').classList.add(product.zaloga ? 'in-stock' : 'out-of-stock');
-        set('.detail-price', product.cena); set('del', product.znizanoIz || ''); set('.detail-description', product.opis || 'Opis ni na voljo.');
+        set('.detail-category', product.kategorija); set('h1', product.naslov);
+        set('.detail-stock', product.naZalogi ? '● Na zalogi' : '● Ni na zalogi');
+        target.querySelector('.detail-stock').classList.add(product.naZalogi ? 'in-stock' : 'out-of-stock');
+        set('.detail-price', cenaVEvrih(product.cena)); set('del', product.staraCena === null ? '' : cenaVEvrih(product.staraCena)); set('.detail-description', product.opis || 'Opis ni na voljo.');
         document.title = product.naslov + ' | KRDELO';
     } catch (error) { target.textContent = 'Podrobnosti izdelka trenutno niso na voljo.'; console.error(error); }
 }
